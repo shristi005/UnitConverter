@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+
+}
+
+.input {
+    color: #3D3D3D;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+    background-color: #FCD34D;
+}
+
+#inputValue {
+    color: #3D3D3D;
+    margin-top: 30px;
+    width: 120px;
+    height: 90px;
+    padding: 9px 27px;
+    font-size: 68px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #FCD34D;
+    border: 3px solid #FDE68A;
+    border-radius: 5px;
+    box-sizing: content-box;
+
+}
+
+#inputValue:focus {
+    outline: 2px solid #FDE68A;
+    box-shadow: 0 0 0 2px rgba(178, 149, 255, 0.3);
+}
+
+#convertBtn {
+    margin-top: 30px;
+    padding: 9px 27px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    color: #3D3D3D;
+    font-size: 1.25rem;
+    border: none;
+    font-style: bold;
+}
+
+
+.converted {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4F4F4;
+}
+
+#length,
+#volume,
+#mass {
+    margin-top: 30px;
+    width: 700px;
+    height: 110px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 1px 1px darkgray;
+
+}
+
+#mass {
+    margin-bottom: 30px;
+}
+
+#length,
+#volume,
+#mass>p {
+    color: #3D3D3D;
+}
